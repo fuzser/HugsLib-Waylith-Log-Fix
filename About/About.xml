@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>HugsLib - 1.7 Waylith Log Fix — Original by UnlimitedHugs</name>
+  <author>WorldLeader</author>
+  <packageId>worldleader.hugslibwaylithlogfix</packageId>
+  <modVersion>1.0.0</modVersion>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <url>https://github.com/fuzser/HugsLib-Waylith-Log-Fix</url>
+  <description>This is a small RimWorld 1.7 compatibility patch for the original HugsLib by UnlimitedHugs. It is not a copy or replacement for HugsLib.
+
+Waylith stores the current game log at Logs/Player.log below RimWorld's persistent data directory. HugsLib 12.0.0 checks the former root-level Player.log path, so opening or publishing the log can fail. This patch makes HugsLib fall back to Logs/Player.log when the former path does not exist.
+
+Requires Harmony and the original HugsLib. Load this patch after HugsLib. Do not use it together with the legacy full HugsLib replacement published by WorldLeader; the patch detects that edition and disables itself to avoid duplicate injection.
+
+Version: 1.0.0. RimWorld 1.7 only.
+
+Original HugsLib author: UnlimitedHugs.
+Original HugsLib Workshop page: https://steamcommunity.com/sharedfiles/filedetails/?id=818773962
+Original HugsLib source: https://github.com/UnlimitedHugs/RimworldHugsLib
+
+
+这是 UnlimitedHugs 原版 HugsLib 的一个小型 RimWorld 1.7 兼容补丁，并非 HugsLib 的复制版或替代版。
+
+Waylith 会把当前游戏日志存放在 RimWorld 持久化数据目录下的 Logs/Player.log。HugsLib 12.0.0 检查的是旧版根目录 Player.log 路径，因此打开或发布日志可能失败。当旧路径不存在时，本补丁会让 HugsLib 改用 Logs/Player.log。
+
+需要 Harmony 和原版 HugsLib，并应在 HugsLib 之后加载。请勿与 WorldLeader 发布的旧版完整 HugsLib 替代版同时使用；本补丁检测到该版本后会自行停用，以避免重复注入。
+
+版本：1.0.0。仅支持 RimWorld 1.7。
+
+原版 HugsLib 作者：UnlimitedHugs。
+原版 HugsLib 创意工坊页面：https://steamcommunity.com/sharedfiles/filedetails/?id=818773962
+原版 HugsLib 源代码：https://github.com/UnlimitedHugs/RimworldHugsLib</description>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+    <li>
+      <packageId>UnlimitedHugs.HugsLib</packageId>
+      <displayName>HugsLib</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/818773962</steamWorkshopUrl>
+      <downloadUrl>https://github.com/UnlimitedHugs/RimworldHugsLib</downloadUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>UnlimitedHugs.HugsLib</li>
+  </loadAfter>
+</ModMetaData>
