@@ -14,6 +14,8 @@ Waylith stores the current game log at Logs/Player.log below RimWorld's persiste
 
 Requires Harmony and the original HugsLib. Load this patch after HugsLib. Do not use it together with the legacy full HugsLib replacement published by WorldLeader; the patch detects that edition and disables itself to avoid duplicate injection.
 
+In-game validation: successfully loaded with Harmony and the original HugsLib on RimWorld 1.7 Waylith, with no startup errors observed.
+
 Version: 1.0.0. RimWorld 1.7 only.
 
 Original HugsLib author: UnlimitedHugs.
@@ -26,6 +28,8 @@ Original HugsLib source: https://github.com/UnlimitedHugs/RimworldHugsLib
 Waylith 会把当前游戏日志存放在 RimWorld 持久化数据目录下的 Logs/Player.log。HugsLib 12.0.0 检查的是旧版根目录 Player.log 路径，因此打开或发布日志可能失败。当旧路径不存在时，本补丁会让 HugsLib 改用 Logs/Player.log。
 
 需要 Harmony 和原版 HugsLib，并应在 HugsLib 之后加载。请勿与 WorldLeader 发布的旧版完整 HugsLib 替代版同时使用；本补丁检测到该版本后会自行停用，以避免重复注入。
+
+实机验证：已在 RimWorld 1.7 Waylith 中与 Harmony、原版 HugsLib 一同成功加载，未发现启动错误。
 
 版本：1.0.0。仅支持 RimWorld 1.7。
 

@@ -12,6 +12,10 @@ Waylith stores the current game log at `Logs/Player.log` below RimWorld's persis
 
 Do not use this add-on with WorldLeader's legacy full HugsLib replacement. If that replacement's compatibility assembly is detected, this add-on logs a warning and does not install its Harmony patch.
 
+## Verification
+
+Version 1.0.0 was successfully load-tested in RimWorld 1.7 Waylith with Harmony and the original HugsLib. No startup errors were observed. The patch remains intentionally limited to correcting HugsLib's current log-file path lookup.
+
 ## Build
 
 ```powershell
